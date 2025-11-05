@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="login-container">
+    <h2>Login</h2>
+    <form method="POST" action="{{ url_for('login') }}">
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+        </div>
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <button type="submit">Login</button>
+    </form>
+    <div class="demo-creds">
+        <p><strong>Demo Users:</strong></p>
+        <ul>
+            <li>alice / password1</li>
+            <li>bob / password2</li>
+            <li>charlie / password3</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}
